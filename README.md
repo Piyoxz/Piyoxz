@@ -1,65 +1,61 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Alvio Adji Januar. I write media servers and OCR in Rust, and web apps in JavaScript and PHP." />
 
-<img src="./assets/hero.svg" width="100%" alt="Alvio Adji Januar, Full Stack Developer" />
+<p align="center">
+  <a href="https://piyoxz.vercel.app"><b>Portfolio</b></a> &nbsp;/&nbsp;
+  <a href="https://www.linkedin.com/in/piyoxz/"><b>LinkedIn</b></a> &nbsp;/&nbsp;
+  <a href="mailto:alvioadjijanuar151@gmail.com"><b>Email</b></a> &nbsp;/&nbsp;
+  <a href="https://instagram.com/notloovin"><b>Instagram</b></a>
+</p>
 
-<br/><br/>
+## [AlvioRelay](https://github.com/Piyoxz/alviorelay)
 
-<a href="https://piyo.my.id"><img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="mailto:alvioadjijanuar151@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://instagram.com/notloovin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+A self-hosted WebRTC SFU written in Rust. Each participant uploads one stream, and the relay forwards it to everyone else in the room.
 
-</div>
+- Rooms, participants and routing live in memory, so it starts without Postgres, MySQL or Redis.
+- The media transport is Sans-I/O, built on `str0m`, with no mutex on the packet hot path.
+- Clients for the web, React Native and Windows desktop.
+- Prebuilt binaries for Linux, macOS and Windows on the [releases page](https://github.com/Piyoxz/alviorelay/releases).
 
-## 👋 About
-
-```js
-const alvio = {
-  alias    : "Piyoxz",
-  born     : 2006,
-  role     : "Full Stack Developer",
-  location : "Indonesia 🇮🇩",
-  learning : ["React", "Advanced JS", "Modern Web Tech"],
-  collab   : "Open to innovative web projects & Google stuff",
-  funFact  : "Started coding before graduating — still going 🚀"
-};
+```sh
+git clone https://github.com/Piyoxz/alviorelay.git && cd alviorelay
+docker compose up -d                  # relay, Prometheus and Grafana
+curl http://localhost:7880/health     # {"status":"healthy"}
 ```
 
-## 🛠 Tech Stack
+## [alvio-ocr](https://github.com/Piyoxz/alvio-ocr)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,py,php,java,react,vue,tailwind,html,nodejs,express,laravel,mysql,mongodb,git,docker,linux,vscode&perline=9" alt="JavaScript, Python, PHP, Java, React, Vue, Tailwind, HTML, Node.js, Express, Laravel, MySQL, MongoDB, Git, Docker, Linux, VS Code" />
-</div>
+<a href="https://github.com/Piyoxz/alvio-ocr"><img src="./assets/ocr.svg" width="100%" alt="A receipt being scanned and turned into text" /></a>
 
-## 🧊 Contributions in 3D
+An OCR library for Rust, running PP-OCRv4 on ONNX Runtime. `recognize()` takes a file path or a URL, and `recognize_files()` works through a batch in parallel. It reads images and multi-page PDFs, returns text with word boxes and confidence, and downloads its models on first run.
 
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
-  <br/><br/>
-  <img src="./assets/snake.svg" width="100%" alt="Snake eating contributions" />
-  <br/><br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Piyoxz&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f59e0b&currStreakLabel=a78bfa" alt="GitHub streak" />
-</div>
+## [Piyobot](https://github.com/IndonesianDev/whatsapp-bot)
 
-## 🔥 Featured Project
+<a href="https://github.com/IndonesianDev/whatsapp-bot/stargazers"><img src="https://img.shields.io/github/stars/IndonesianDev/whatsapp-bot?style=flat-square&label=stars&labelColor=1d1a16&color=FFC531" alt="Stars" /></a>
+<a href="https://github.com/IndonesianDev/whatsapp-bot/forks"><img src="https://img.shields.io/github/forks/IndonesianDev/whatsapp-bot?style=flat-square&label=forks&labelColor=1d1a16&color=C4441C" alt="Forks" /></a>
 
-<div align="center">
+A WhatsApp bot in Node.js for groups and private chats: sticker maker, media downloader, quizzes, reminders, prayer times and group moderation. Built with [SlavyanDesu](https://github.com/SlavyanDesu) and [VideFrelan](https://github.com/VideFrelan).
 
-### [🤖 IndonesianDev / whatsapp-bot](https://github.com/IndonesianDev/whatsapp-bot)
+## More things I've built
 
-<img src="https://img.shields.io/github/stars/IndonesianDev/whatsapp-bot?style=for-the-badge&color=a78bfa&labelColor=0d1117" alt="Stars"/>
-<img src="https://img.shields.io/github/forks/IndonesianDev/whatsapp-bot?style=for-the-badge&color=f59e0b&labelColor=0d1117" alt="Forks"/>
-<img src="https://img.shields.io/github/languages/top/IndonesianDev/whatsapp-bot?style=for-the-badge&color=6D28D9&labelColor=0d1117" alt="Top language"/>
+| Project | What it does | Built with | |
+| :-- | :-- | :-- | :-- |
+| **Piyo-Tools** | Everyday utilities for developers. Currently my main web project. | React, Node.js | [Open](https://piyo-tools.vercel.app) |
+| **Piyo Store** | Online store for buying and selling | React, Next.js | [Open](https://piyo-store.vercel.app) |
+| **CV Generator** | Fill in a form, pick a template, get a CV | React, PDF.js | [Open](https://piyo-cv-generator.vercel.app) |
+| **Piyo Downloader** | Saves videos from social platforms | Node.js, Express | [Open](https://piyodownloader.vercel.app) |
+| **Perpustakaan Digital** | Library system with book search and online loans | PHP, MySQL | [Open](https://perpustakaan-sand.vercel.app) / [Code](https://github.com/Piyoxz/perpustakaan) |
+| **Secreto v2** | Encrypted storage for private notes and data | | [Code](https://github.com/Piyoxz/Secreto-v2) |
+| **Piyoflix** | Netflix-style interface for browsing movies | React | [Code](https://github.com/Piyoxz/piyoflix) |
 
-</div>
+## Background
 
----
+| | |
+| :-- | :-- |
+| **2023 to now** | Developer, Traspac Makmur Sejahtera |
+| **2023 to now** | D3 IT, Politeknik Elektronika Negeri Surabaya (PENS) |
+| **2020 to 2023** | Software engineering, SMKN 2 Kota Bekasi |
+| **Awards** | 1st place, Traspac internal IT competition. Finalist, LKS SMK West Java (web). |
 
-<div align="center">
+**I work with** Rust, JavaScript, TypeScript, PHP, Python, Java, React, Vue, Next.js, Node.js, Express, Laravel, MySQL, PostgreSQL, MongoDB and Docker.
 
-> *"Code is like humor. When you have to explain it, it's bad."* — Cory House
-
-<img src="https://komarev.com/ghpvc/?username=Piyoxz&color=a78bfa&style=flat-square&label=profile+views" alt="Profile views"/>
-
-**Thanks for stopping by 🙏**
-
-</div>
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D view of my GitHub contributions over the past year" />
