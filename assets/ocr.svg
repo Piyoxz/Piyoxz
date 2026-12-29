@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Animated receipt being scanned and turned into text">
+  <defs>
+    <clipPath id="c"><rect width="1200" height="360" rx="14"/></clipPath>
+    <clipPath id="paper"><rect width="360" height="280"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)" font-family="ui-monospace,Consolas,Menlo,monospace">
+    <rect width="1200" height="360" fill="#C4441C"/>
+
+    <g transform="translate(100 52) rotate(-6)">
+      <rect x="12" y="12" width="360" height="280" fill="#7E260B"/>
+      <rect width="360" height="280" fill="#FFF8E6"/>
+      <g font-size="24" fill="#1d1a16">
+        <text x="28" y="60" font-weight="700">PIYO STORE</text>
+        <text x="28" y="118">Kopi susu</text><text x="332" y="118" text-anchor="end">18.000</text>
+        <text x="28" y="160">Roti bakar</text><text x="332" y="160" text-anchor="end">15.000</text>
+        <path d="M28 184H332" stroke="#1d1a16" stroke-width="2" stroke-dasharray="6 6"/>
+        <text x="28" y="224" font-weight="700">Total</text><text x="332" y="224" text-anchor="end" font-weight="700">33.000</text>
+      </g>
+      <g fill="none" stroke="#E8502A" stroke-width="3">
+        <path d="M20 36H184V70H20Z"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.1;.12;.94;1" dur="7s" repeatCount="indefinite"/></path>
+        <path d="M20 95H170V127H20ZM236 95H340V127H236Z"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.21;.23;.94;1" dur="7s" repeatCount="indefinite"/></path>
+        <path d="M20 137H184V169H20ZM236 137H340V169H236Z"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.29;.31;.94;1" dur="7s" repeatCount="indefinite"/></path>
+        <path d="M20 200H112V233H20ZM236 200H340V233H236Z"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.41;.43;.94;1" dur="7s" repeatCount="indefinite"/></path>
+      </g>
+      <g clip-path="url(#paper)">
+        <rect y="-60" width="360" height="46" fill="#FFC531" fill-opacity=".55">
+          <animate attributeName="y" values="-36;234;290;290" keyTimes="0;.5;.6;1" dur="7s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <g font-size="34" fill="#FFF8E6">
+      <g font-weight="700"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.12;.15;.94;1" dur="7s" repeatCount="indefinite"/>
+        <text x="620" y="96">PIYO STORE</text></g>
+      <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.23;.26;.94;1" dur="7s" repeatCount="indefinite"/>
+        <text x="620" y="164">Kopi susu</text><text x="1120" y="164" text-anchor="end">18.000</text></g>
+      <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.31;.34;.94;1" dur="7s" repeatCount="indefinite"/>
+        <text x="620" y="214">Roti bakar</text><text x="1120" y="214" text-anchor="end">15.000</text></g>
+      <g font-weight="700" fill="#FFC531"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.43;.46;.94;1" dur="7s" repeatCount="indefinite"/>
+        <text x="620" y="282">Total</text><text x="1120" y="282" text-anchor="end">33.000</text></g>
+    </g>
+  </g>
+</svg>
