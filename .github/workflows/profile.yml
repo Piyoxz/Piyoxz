@@ -3,9 +3,10 @@ name: Update Profile
 on:
   push:
     paths:
+      - "scripts/cards.mjs"
       - ".github/workflows/profile.yml"
   schedule:
-    - cron: "0 18 * * *" # 01:00 WIB
+    - cron: "0 18 * * 0" # Senin 01:00 WIB, memperbarui star dan fork Piyobot
   workflow_dispatch:
 
 permissions:
@@ -17,24 +18,15 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: 3D contribution
-        continue-on-error: true
-        uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Draw cards
+        run: node scripts/cards.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Snake
-        continue-on-error: true
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            assets/snake.svg?color_snake=#f59e0b&color_dots=#161b22,#3b2a6b,#6d28d9,#8b5cf6,#c4b5fd
 
       - name: Commit & push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git diff --cached --quiet || (git commit -m "chore: update profile" && git push)
+          git rm -rq --ignore-unmatch profile-3d-contrib assets/snake.svg
+          git add assets
+          git diff --cached --quiet || (git commit -m "chore: redraw profile cards" && git pull --rebase && git push)
