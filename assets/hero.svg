@@ -1,80 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Alvio Adji Januar, Full Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="Alvio Adji Januar. Animated diagram of AlvioRelay forwarding one stream to three subscribers.">
   <defs>
-    <clipPath id="frame"><rect width="1200" height="400" rx="18"/></clipPath>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f0c29"/><stop offset=".5" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0d1117"/>
-    </linearGradient>
-    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c4b5fd"/>
-    </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#13102f"/><stop offset="1" stop-color="#13102f" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity=".45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
-    </radialGradient>
-
-    <path id="sq" d="M100,0L0,42L-100,0L0,-42Z">
-      <animate attributeName="d" dur="4s" repeatCount="indefinite" values="M100,0L0,42L-100,0L0,-42Z;M97,11L-26,41L-97,-11L26,-41Z;M87,21L-50,36L-87,-21L50,-36Z;M71,30L-71,30L-71,-30L71,-30Z;M50,36L-87,21L-50,-36L87,-21Z;M26,41L-97,11L-26,-41L97,-11Z;M0,42L-100,0L0,-42L100,0Z"/>
-    </path>
-    <g id="cube" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
-      <use href="#sq" y="64" fill="#6d28d9" fill-opacity=".35"/>
-      <path fill="none" d="M100,-64v128M0,-22v128M-100,-64v128M0,-106v128">
-        <animate attributeName="d" dur="4s" repeatCount="indefinite" values="M100,-64v128M0,-22v128M-100,-64v128M0,-106v128;M97,-53v128M-26,-23v128M-97,-75v128M26,-105v128;M87,-43v128M-50,-28v128M-87,-85v128M50,-100v128;M71,-34v128M-71,-34v128M-71,-94v128M71,-94v128;M50,-28v128M-87,-43v128M-50,-100v128M87,-85v128;M26,-23v128M-97,-53v128M-26,-105v128M97,-75v128;M0,-22v128M-100,-64v128M0,-106v128M100,-64v128"/>
+    <clipPath id="c"><rect width="1200" height="520" rx="14"/></clipPath>
+    <pattern id="iso" width="80" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 20L40 0L80 20L40 40Z" fill="none" stroke="#F0B01F"/>
+    </pattern>
+    <g id="slab">
+      <path d="M0-50L100 0L0 50L-100 0Z" fill="#51463b"/>
+      <path d="M-100 0L0 50V84L-100 34Z" fill="#1d1a16"/>
+      <path d="M100 0L0 50V84L100 34Z" fill="#332c25"/>
+      <path d="M20 57L84 25" stroke="#1d1a16" stroke-width="8"/>
+      <path d="M-84 25L-50 42" stroke="#E8502A" stroke-width="6">
+        <animate attributeName="opacity" values="1;.35;1" dur="1.2s" repeatCount="indefinite"/>
       </path>
-      <use href="#sq" y="-64" fill="#a78bfa" fill-opacity=".25"/>
+      <path d="M-40 47L-30 52" stroke="#FFF8E6" stroke-width="6"/>
     </g>
-    <text id="name" x="70" y="150" font-size="58" font-weight="800">Alvio Adji Januar</text>
+    <g id="tile">
+      <path d="M0-22L44 0L0 22L-44 0Z" fill="#FFF8E6"/>
+      <path d="M-44 0L0 22V36L-44 14Z" fill="#DCCB9A"/>
+      <path d="M44 0L0 22V36L44 14Z" fill="#C4B27C"/>
+    </g>
+    <path id="screen" d="M0-14L28 0L0 14L-28 0Z"/>
+    <g id="p">
+      <path d="M0-14L12-8L0-2L-12-8Z" fill="#FF7A52"/>
+      <path d="M-12-8L0-2V8L-12 2Z" fill="#A8330F"/>
+      <path d="M12-8L0-2V8L12 2Z" fill="#D2451D"/>
+    </g>
   </defs>
 
-  <g clip-path="url(#frame)" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
-    <rect width="1200" height="400" fill="url(#bg)"/>
+  <g clip-path="url(#c)" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" fill="#1d1a16">
+    <rect width="1200" height="520" fill="#FFC531"/>
+    <rect width="1200" height="520" fill="url(#iso)"/>
 
-    <g fill="#fff">
-      <circle cx="90" cy="50" r="1.5"/><circle cx="330" cy="35" r="1"/><circle cx="560" cy="70" r="1.5"/>
-      <circle cx="720" cy="190" r="1"/><circle cx="1130" cy="60" r="1.5"/><circle cx="800" cy="215" r="1"/>
-      <circle cx="690" cy="40" r="2"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
-      <circle cx="1150" cy="210" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle>
+    <g font-size="96" font-weight="800">
+      <text x="60" y="140" textLength="435">Alvio Adji</text>
+      <text x="60" y="236" textLength="308">Januar</text>
+    </g>
+    <g font-size="23" font-weight="500">
+      <text x="64" y="296">I write media servers and OCR in Rust,</text>
+      <text x="64" y="327">and web apps in JavaScript and PHP.</text>
+    </g>
+    <g font-size="17">
+      <text x="64" y="442">Developer at Traspac Makmur Sejahtera</text>
+      <text x="64" y="466">D3 IT student at PENS</text>
     </g>
 
-    <!-- lantai perspektif -->
-    <rect y="270" width="1200" height="130" fill="#13102f"/>
-    <g fill="#8b5cf6">
-      <path fill="none" stroke="#8b5cf6" stroke-opacity=".6" stroke-width="1.5" d="M-1800 400L600 270L-1560 400M-1320 400L600 270L-1080 400M-840 400L600 270L-600 400M-360 400L600 270L-120 400M120 400L600 270L360 400M600 400L600 270L840 400M1080 400L600 270L1320 400M1560 400L600 270L1800 400M2040 400L600 270L2280 400M2520 400L600 270L2760 400M3000 400L600 270"/>
-      <rect width="1200" height="2" y="335"><animate attributeName="y" values="335;344;357;374;400" dur="1.5s" repeatCount="indefinite"/></rect>
-      <rect width="1200" height="1.6" y="313"><animate attributeName="y" values="313;317;322;328;335" dur="1.5s" repeatCount="indefinite"/></rect>
-      <rect width="1200" height="1.3" y="302"><animate attributeName="y" values="302;307;313" dur="1.5s" repeatCount="indefinite"/></rect>
-      <rect width="1200" height="1" y="296"><animate attributeName="y" values="296;302" dur="1.5s" repeatCount="indefinite"/></rect>
-      <rect width="1200" height="1" y="292"><animate attributeName="y" values="292;296" dur="1.5s" repeatCount="indefinite"/></rect>
-    </g>
-    <rect y="270" width="1200" height="60" fill="url(#fade)"/>
-    <ellipse cx="600" cy="270" rx="620" ry="28" fill="url(#glow)"/>
-
-    <!-- teks timbul -->
-    <g fill="#4c1d95">
-      <use href="#name" x="6" y="6"/><use href="#name" x="5" y="5"/><use href="#name" x="4" y="4"/>
-      <use href="#name" x="3" y="3"/><use href="#name" x="2" y="2"/><use href="#name" x="1" y="1"/>
-    </g>
-    <use href="#name" fill="url(#face)"/>
-
-    <g font-size="24" font-weight="600" fill="#a78bfa">
-      <text x="72" y="198" opacity="0">Full Stack Developer
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.29;.33;1" dur="9s" repeatCount="indefinite"/></text>
-      <text x="72" y="198" opacity="0">React · Vue · Laravel · Node.js
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.29;.33;1" dur="9s" begin="3s" repeatCount="indefinite"/></text>
-      <text x="72" y="198" opacity="0">Open to collaboration
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.29;.33;1" dur="9s" begin="6s" repeatCount="indefinite"/></text>
+    <!-- jalur -->
+    <path d="M870 230L990 290L870 350L750 290Z" fill="#DB9C10"/>
+    <g fill="none" stroke="#1d1a16" stroke-width="3" stroke-linejoin="round">
+      <path d="M630 410L870 290L1110 170"/>
+      <path d="M870 290L1110 410"/>
+      <path d="M1000 355L850 430"/>
     </g>
 
-    <!-- kubus -->
-    <g transform="translate(960 150)">
-      <circle r="190" fill="url(#glow)"/>
-      <use href="#cube" stroke="#c4b5fd"/>
-      <use href="#cube" stroke="#f59e0b" transform="scale(-.45 .45)"/>
-      <ellipse rx="160" ry="48" fill="none" stroke="#a78bfa" stroke-opacity=".4" stroke-dasharray="4 8"/>
-      <circle r="6" fill="#f59e0b">
-        <animateMotion dur="6s" repeatCount="indefinite" path="M160,0A160,48 0 1 1 -160,0A160,48 0 1 1 160,0"/>
-      </circle>
+    <!-- paket masuk -->
+    <use href="#p"><animateMotion dur="1.8s" repeatCount="indefinite" path="M630 410L870 290"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-.6s" repeatCount="indefinite" path="M630 410L870 290"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-1.2s" repeatCount="indefinite" path="M630 410L870 290"/></use>
+    <!-- paket keluar -->
+    <use href="#p"><animateMotion dur="1.8s" repeatCount="indefinite" path="M870 290L1110 170"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-.6s" repeatCount="indefinite" path="M870 290L1110 170"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-1.2s" repeatCount="indefinite" path="M870 290L1110 170"/></use>
+    <use href="#p"><animateMotion dur="1.8s" repeatCount="indefinite" path="M870 290L1110 410"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-.6s" repeatCount="indefinite" path="M870 290L1110 410"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-1.2s" repeatCount="indefinite" path="M870 290L1110 410"/></use>
+    <use href="#p"><animateMotion dur="1.8s" repeatCount="indefinite" path="M870 290L1000 355L850 430"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-.6s" repeatCount="indefinite" path="M870 290L1000 355L850 430"/></use>
+    <use href="#p"><animateMotion dur="1.8s" begin="-1.2s" repeatCount="indefinite" path="M870 290L1000 355L850 430"/></use>
+
+    <!-- relay -->
+    <use href="#slab" x="870" y="256"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1"/>
+      <use href="#slab" x="870" y="210"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -15;0 0" dur="3.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1"/>
+      <use href="#slab" x="870" y="164"/>
+    </g>
+
+    <!-- klien -->
+    <use href="#tile" x="630" y="398"/><use href="#screen" x="630" y="398" fill="#E8502A"/>
+    <use href="#tile" x="1110" y="158"/><use href="#screen" x="1110" y="158"/>
+    <use href="#tile" x="1110" y="398"/><use href="#screen" x="1110" y="398"/>
+    <use href="#tile" x="850" y="418"/><use href="#screen" x="850" y="418"/>
+
+    <g font-size="17" font-weight="600" text-anchor="middle">
+      <text x="870" y="66">AlvioRelay, a WebRTC SFU in Rust</text>
+      <text x="630" y="462">publisher</text>
+      <text x="850" y="482">subscriber</text>
+      <text x="1110" y="222">subscriber</text>
+      <text x="1110" y="462">subscriber</text>
     </g>
   </g>
 </svg>
