@@ -37,25 +37,25 @@ A WhatsApp bot in Node.js for groups and private chats: sticker maker, media dow
 
 ## More things I've built
 
-| Project | What it does | Built with | |
-| :-- | :-- | :-- | :-- |
-| **Piyo-Tools** | Everyday utilities for developers. Currently my main web project. | React, Node.js | [Open](https://piyo-tools.vercel.app) |
-| **Piyo Store** | Online store for buying and selling | React, Next.js | [Open](https://piyo-store.vercel.app) |
-| **CV Generator** | Fill in a form, pick a template, get a CV | React, PDF.js | [Open](https://piyo-cv-generator.vercel.app) |
-| **Piyo Downloader** | Saves videos from social platforms | Node.js, Express | [Open](https://piyodownloader.vercel.app) |
-| **Perpustakaan Digital** | Library system with book search and online loans | PHP, MySQL | [Open](https://perpustakaan-sand.vercel.app) / [Code](https://github.com/Piyoxz/perpustakaan) |
-| **Secreto v2** | Encrypted storage for private notes and data | | [Code](https://github.com/Piyoxz/Secreto-v2) |
-| **Piyoflix** | Netflix-style interface for browsing movies | React | [Code](https://github.com/Piyoxz/piyoflix) |
+<p align="center">
+  <a href="https://github.com/IndonesianDev/whatsapp-bot"><img src="./assets/card-piyobot.svg" width="49%" alt="Piyobot, a WhatsApp bot for groups and private chats" /></a>
+  <a href="https://piyo-tools.vercel.app"><img src="./assets/card-tools.svg" width="49%" alt="Piyo-Tools, everyday utilities for developers" /></a>
+  <a href="https://piyo-store.vercel.app"><img src="./assets/card-store.svg" width="49%" alt="Piyo Store, an online store" /></a>
+  <a href="https://piyo-cv-generator.vercel.app"><img src="./assets/card-cv.svg" width="49%" alt="CV Generator" /></a>
+  <a href="https://piyodownloader.vercel.app"><img src="./assets/card-downloader.svg" width="49%" alt="Piyo Downloader, saves videos from social platforms" /></a>
+  <a href="https://github.com/Piyoxz/perpustakaan"><img src="./assets/card-library.svg" width="49%" alt="Perpustakaan Digital, book search and online loans" /></a>
+  <a href="https://github.com/Piyoxz/Secreto-v2"><img src="./assets/card-secreto.svg" width="49%" alt="Secreto v2, encrypted storage for private notes" /></a>
+  <a href="https://github.com/Piyoxz/piyoflix"><img src="./assets/card-piyoflix.svg" width="49%" alt="Piyoflix, a Netflix-style interface for browsing movies" /></a>
+</p>
+
+Piyobot is built with [SlavyanDesu](https://github.com/SlavyanDesu) and [VideFrelan](https://github.com/VideFrelan).
+
+## What I work with
+
+<img src="./assets/stack.svg" width="100%" alt="Languages: Rust, JavaScript, TypeScript, PHP, Python, Java. Frontend: React, Vue, Next.js, Tailwind CSS. Backend: Node.js, Express, Laravel. Data and tools: PostgreSQL, MySQL, MongoDB, Docker, Git." />
 
 ## Background
 
-| | |
-| :-- | :-- |
-| **2023 to now** | Developer, Traspac Makmur Sejahtera |
-| **2023 to now** | D3 IT, Politeknik Elektronika Negeri Surabaya (PENS) |
-| **2020 to 2023** | Software engineering, SMKN 2 Kota Bekasi |
-| **Awards** | 1st place, Traspac internal IT competition. Finalist, LKS SMK West Java (web). |
-
-**I work with** Rust, JavaScript, TypeScript, PHP, Python, Java, React, Vue, Next.js, Node.js, Express, Laravel, MySQL, PostgreSQL, MongoDB and Docker.
-
-<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D view of my GitHub contributions over the past year" />
+- **Now:** developer at Traspac Makmur Sejahtera, and D3 IT student at Politeknik Elektronika Negeri Surabaya (PENS)
+- **Before:** software engineering at SMKN 2 Kota Bekasi, 2020 to 2023
+- **Awards:** 1st place in Traspac's internal IT competition, and finalist at LKS SMK West Java (web)
